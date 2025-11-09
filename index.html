@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Virz Official Store</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at center, #000, #111);
+  color: #ffd700;
+  overflow-x: hidden;
+}
+header {
+  text-align: center;
+  padding: 20px;
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #ffd700;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px #ffd700;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  background: rgba(20, 20, 20, 0.8);
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(6px);
+}
+nav button {
+  background: none;
+  border: none;
+  color: #ffd700;
+  font-size: 1em;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+nav button:hover {
+  background: rgba(255, 215, 0, 0.2);
+}
+section {
+  display: none;
+  padding: 20px;
+}
+.active {
+  display: block;
+}
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #ffd700;
+  display: block;
+  margin: 10px auto;
+}
+.product {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+}
+.product h3 {
+  margin: 0;
+  color: #fff;
+}
+.product p {
+  margin: 5px 0 10px;
+  color: #ffd700;
+}
+.product a {
+  display: inline-block;
+  background: #ffd700;
+  color: #000;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.product a:hover {
+  background: #fff;
+}
+.payment p span {
+  cursor: pointer;
+  background: rgba(255, 215, 0, 0.15);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.payment img {
+  display: block;
+  margin: 10px auto;
+  width: 150px;
+  border-radius: 10px;
+  border: 2px solid #ffd700;
+}
+.contact button {
+  background: #ffd700;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px;
+  font-weight: bold;
+}
+.contact button:hover {
+  background: #fff;
+}
+
+/* Background Stars */
+.stars, .stars2 {
+  position: fixed;
+  top: 0; left: 0;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, #fff 1px, transparent 1px),
+              radial-gradient(circle, #ffd700 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: move1 60s linear infinite;
+  z-index: -1;
+  opacity: 0.5;
+}
+.stars2 {
+  animation: move2 90s linear infinite;
+  opacity: 0.3;
+}
+@keyframes move1 {
+  0% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-800px, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+@keyframes move2 {
+  0% { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(800px, 0, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="stars2"></div>
+
+  
+  
+<header>Virz Official Store</header>
+
+<nav>
+  <button onclick="showSection('profile')">Profile</button>
+  <button onclick="showSection('list')">List Jualan</button>
+  <button onclick="showSection('payment')">Payment</button>
+  <button onclick="showSection('contact')">Contact</button>
+</nav>
+
+<section id="profile" class="active profile">
+  <img src="https://files.catbox.moe/4ww2jr.jpg" alt="Profile">
+  <h2 style="text-align:center;">Virz Official</h2>
+  <p style="text-align:center;">Selamat datang di store resmi kami! Temukan produk terbaik dengan harga bersahabat 💫
+     Virz Official Real Pt
+       @SARXXGANTENG,
+       @RizNotdev,
+       Dev sc Vcrasher Invictuz , Owner sc Vcrasher Invictuz
+       Dev sc Voskow Infinity,
+       Owner Vixctuz Area </p>
+</section>
+
+<section id="list" class="list">
+  <div class="product"><h3>Virtual Private Server (VPS)</h3><p>Harga: 30.000 - 60.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Script Vcrasher Invictuz No Up</h3><p>Harga: 20.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Script Vcrasher Invictuz Full Up</h3><p>Harga: 30.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Ress Sc Vcrasher Invictuz</h3><p>Harga: 50.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Pt Sc Vcrasher Invictuz</h3><p>Harga: 65.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Mod Sc Vcrasher Invictuz</h3><p>Harga: 100.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Pt Basic</h3><p>Harga: 15.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Pt Vip</h3><p>Harga: 60.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+  <div class="product"><h3>Pt Pribadi</h3><p>Harga: 95.000</p><a href="https://t.me/Virzofc" target="_blank">Order via Telegram</a></div>
+</section>
+
+<section id="payment" class="payment">
+  <h2>Pembayaran</h2>
+  <p>Dana: <span onclick="copyText('088989929756')">088989929756</span></p>
+  <p>Gopay: <span onclick="copyText('0881036589075')">0881036589075</span></p>
+  <h3>QRIS</h3>
+  <img src="https://files.catbox.moe/sd1xu4.jpg" alt="QRIS">
+  <button onclick="downloadQR()">Download QR</button>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <button onclick="window.open('https://t.me/Virzofc', '_blank')">Admin</button>
+  <button onclick="window.open('https://t.me/Virzofc', '_blank')">Testimoni</button>
+  <button onclick="window.open('https://t.me/Virzofc', '_blank')">Bot Limit</button>
+</section>
+
+<audio id="bgmusic" loop>
+  <source src="https://files.catbox.moe/6hzoyx.m4a" type="audio/mpeg">
+</audio>
+
+<script>
+function showSection(id) {
+  document.querySelectorAll("section").forEach(s => s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+
+function copyText(text) {
+  navigator.clipboard.writeText(text);
+  alert("Nomor berhasil disalin: " + text);
+}
+
+function downloadQR() {
+  const link = document.createElement('a');
+  link.href = "https://files.catbox.moe/sd1xu4.jpg";
+  link.download = "Virz_Official_QRIS.jpg";
+  link.click();
+}
+
+// Musik mulai setelah klik pertama
+let musicStarted = false;
+document.body.addEventListener('click', function() {
+  if (!musicStarted) {
+    document.getElementById("bgmusic").play();
+    musicStarted = true;
+  }
+});
+</script>
+</body>
+</html>
